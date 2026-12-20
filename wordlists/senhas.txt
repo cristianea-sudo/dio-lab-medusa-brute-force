@@ -1,0 +1,9 @@
+123456
+password
+admin
+12345
+user
+toor
+msfadmin
+service
+postgres

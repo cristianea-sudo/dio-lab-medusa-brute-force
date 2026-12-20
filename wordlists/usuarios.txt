@@ -1,0 +1,7 @@
+admin
+user
+guest
+test
+msfadmin
+service
+postgres
